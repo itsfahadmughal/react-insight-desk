@@ -34,3 +34,16 @@ npm run test:e2e
 ## Limitations
 
 The previews, scores and documents are fabricated. Local storage is neither a server-side database nor a tamper-proof audit trail; there are no accounts, authorization, real uploads, production monitoring or real classification. The sample illustrates a workflow instead of claiming to reproduce any commercial system.
+
+
+## Publish the demo
+
+In repository **Settings → Pages**, choose **GitHub Actions** as the source. Then run **Deploy portfolio demo** from the **Actions** tab on `main`. The workflow builds with the project base path, loads the compiled app in Chromium to verify it, and captures desktop and mobile screenshots before deploying only the compiled site. The deployment run shows the published URL.
+
+After a successful deployment:
+
+- [Live demo](https://itsfahadmughal.github.io/react-insight-desk/)
+- [Desktop screenshot](https://itsfahadmughal.github.io/react-insight-desk/screenshots/demo-desktop.png)
+- [Mobile screenshot](https://itsfahadmughal.github.io/react-insight-desk/screenshots/demo-mobile.png)
+
+The screenshots are also available as the `demo-screenshots` artifact of the deployment workflow.
